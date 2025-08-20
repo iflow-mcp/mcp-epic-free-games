@@ -3,12 +3,12 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mcp-epic-free-games"
+name = "iflow-mcp_mcp-epic-free-games"
 version = "0.1.2"
 description = "A Model Context Protocol server for Epic Games Store free games information"
 readme = "README.md"
 license = {text = "MIT"}
-requires-python = ">=3.13"
+requires-python = ">=3.9"
 authors = [
     {name = "meethuhu", email = "meethuhu@example.com"},
 ]
